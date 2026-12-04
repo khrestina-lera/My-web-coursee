@@ -1,2 +1,226 @@
+
+<!DOCTYPE html>
+<html lang="uk">
 <head>
- <link rel="stylesheet" href="style.css"> 
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="VinylMood — світ вінілових платівок">
+    <title>VinylMood — Feel the Music</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h2>VINYL<span>MOOD</span></h2>
+
+        <nav>
+            <a href="#features">Колекція</a>
+            <a href="#genres">Жанри</a>
+            <a href="#plans">Тарифи</a>
+            <a href="#subscribe">Підписка</a>
+        </nav>
+
+        <a href="#plans">BROWSE</a>
+    </header>
+
+    <main>
+
+        <section id="hero">
+            <p>SYSTEM STATUS: ANALOG MODE</p>
+
+            <h1>
+                FEEL THE
+                <span>MUSIC</span>
+                DIFFERENTLY
+            </h1>
+
+            <p>
+                Відкрий магію вінілового звучання.
+                Збирай улюблені платівки, знаходь рідкісні релізи
+                та створюй власну музичну колекцію.
+            </p>
+
+            <a href="#features">EXPLORE COLLECTION</a>
+            <a href="#subscribe">JOIN VINYL CLUB</a>
+
+            <img
+                src="https://images.unsplash.com/photo-1603048588665-791ca8aea617?w=900"
+                alt="Чорна вінілова платівка на програвачі">
+        </section>
+
+        <section id="features">
+            <h2>WHAT'S INSIDE</h2>
+
+            <p>Усе для справжніх поціновувачів аналогового звуку.</p>
+
+            <ul>
+                <li>Велика колекція вінілових платівок</li>
+                <li>Рідкісні та лімітовані видання</li>
+                <li>Нові музичні релізи</li>
+                <li>Персональні музичні добірки</li>
+                <li>Історія та інформація про виконавців</li>
+            </ul>
+
+            <h3>HOW TO START</h3>
+
+            <ol>
+                <li>Створи власний профіль.</li>
+                <li>Обери улюблені музичні жанри.</li>
+                <li>Знайди платівки та створи свою колекцію.</li>
+            </ol>
+        </section>
+
+        <section id="genres">
+            <h2>EXPLORE THE SOUND</h2>
+
+            <p>Обери музичний напрям для своєї колекції.</p>
+
+            <ul>
+                <li>Rock</li>
+                <li>Jazz</li>
+                <li>Electronic</li>
+                <li>Hip-Hop</li>
+                <li>Pop</li>
+            </ul>
+        </section>
+
+        <section id="plans">
+            <h2>CHOOSE YOUR VIBE</h2>
+
+            <table>
+                <caption>VINYL MOOD MEMBERSHIP</caption>
+
+                <thead>
+                    <tr>
+                        <th scope="col">Можливості</th>
+                        <th scope="col">Starter</th>
+                        <th scope="col">Collector</th>
+                        <th scope="col">Legend</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <th scope="row">Колекція</th>
+                        <td>5 платівок</td>
+                        <td>50 платівок</td>
+                        <td>Безліміт</td>
+                    </tr>
+
+                    <tr>
+                        <th scope="row">Новинки</th>
+                        <td>—</td>
+                        <td>Так</td>
+                        <td>Так</td>
+                    </tr>
+
+                    <tr>
+                        <th scope="row">Рідкісні релізи</th>
+                        <td>—</td>
+                        <td>—</td>
+                        <td>Так</td>
+                    </tr>
+
+                    <tr>
+                        <th scope="row">Ціна</th>
+                        <td>Free</td>
+                        <td>$9.99</td>
+                        <td>$19.99</td>
+                    </tr>
+
+                    <tr>
+                        <td colspan="4">
+                            Обери тариф, який відповідає твоєму музичному настрою!
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="subscribe">
+            <h2>JOIN THE VINYL CLUB</h2>
+
+            <p>Приєднуйся до світу справжньої музики!</p>
+
+            <form action="#" method="get">
+
+                <p>
+                    <label for="name">Твоє ім'я:</label>
+                    <input type="text" id="name" name="name"
+                        placeholder="Введи своє ім'я" required>
+                </p>
+
+                <p>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email"
+                        placeholder="example@email.com" required>
+                </p>
+
+                <p>
+                    <label for="phone">Телефон:</label>
+                    <input type="tel" id="phone" name="phone"
+                        placeholder="+380...">
+                </p>
+
+                <p>
+                    <label for="plan">Обери тариф:</label>
+                    <select id="plan" name="plan">
+                        <option value="starter">Starter</option>
+                        <option value="collector">Collector</option>
+                        <option value="legend">Legend</option>
+                    </select>
+                </p>
+
+                <fieldset>
+                    <legend>Формат повідомлень:</legend>
+
+                    <label>
+                        <input type="radio" name="contact" value="email" checked>
+                        Email
+                    </label>
+
+                    <label>
+                        <input type="radio" name="contact" value="telegram">
+                        Telegram
+                    </label>
+                </fieldset>
+
+                <p>
+                    <label>
+                        <input type="checkbox" name="agreement" required>
+                        Я погоджуюся з умовами підписки
+                    </label>
+                </p>
+
+                <p>
+                    <label for="message">Твої побажання:</label>
+                    <textarea id="message" name="message"
+                        rows="4" placeholder="Розкажи про свої музичні вподобання..."></textarea>
+                </p>
+
+                <button type="submit">JOIN NOW</button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <h2>VINYLMOOD</h2>
+
+        <p>Feel the music. Live the moment.</p>
+
+        <p>Contact: <a href="mailto:hello@viny lmood.com">Email us</a></p>
+
+        <p>
+            <a href="#">Instagram</a>
+            <a href="#">Facebook</a>
+            <a href="#">TikTok</a>
+        </p>
+
+        <p>© 2026 VinylMood. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
