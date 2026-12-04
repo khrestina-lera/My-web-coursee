@@ -1,1 +1,192 @@
 
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VinylMood — Колекція вінілових платівок</title>
+</head>
+<body>
+
+    <header>
+        <h2>VinylMood</h2>
+        <nav>
+            <a href="#about">Про колекцію</a>
+            <a href="#features">Можливості</a>
+            <a href="#plans">Тарифи</a>
+            <a href="#subscribe">Підписка</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="about">
+            <h1>VinylMood — твій світ вінілових платівок</h1>
+            <p>
+                Збирай улюблені вінілові платівки, відкривай нову музику
+                та створюй власну музичну колекцію.
+                VinylMood допоможе зберігати історію твоїх музичних відкриттів.
+            </p>
+
+            <img
+                src="https://images.unsplash.com/photo-1603048588665-791ca8aea617"
+                alt="Вінілова платівка на програвачі"
+                width="400"
+            >
+        </section>
+
+        <section id="features">
+            <h2>Що всередині VinylMood?</h2>
+
+            <ul>
+                <li>Створення власної колекції платівок.</li>
+                <li>Збереження улюблених альбомів.</li>
+                <li>Пошук музики за жанрами.</li>
+                <li>Оцінювання прослуханих альбомів.</li>
+                <li>Відстеження нових музичних надходжень.</li>
+            </ul>
+
+            <h3>Як почати користуватися за 3 кроки?</h3>
+            <ol>
+                <li>Зареєструйся на VinylMood.</li>
+                <li>Додай свої улюблені платівки.</li>
+                <li>Насолоджуйся власною музичною колекцією.</li>
+            </ol>
+        </section>
+
+        <section id="plans">
+            <h2>Тарифи VinylMood</h2>
+
+            <table border="1">
+                <caption>Обери свій план підписки</caption>
+
+                <thead>
+                    <tr>
+                        <th scope="col">Можливості</th>
+                        <th scope="col">Basic</th>
+                        <th scope="col">Collector</th>
+                        <th scope="col">Premium</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <th scope="row">Ціна на місяць</th>
+                        <td>Безкоштовно</td>
+                        <td>99 грн</td>
+                        <td>199 грн</td>
+                    </tr>
+
+                    <tr>
+                        <th scope="row">Кількість платівок</th>
+                        <td>До 20</td>
+                        <td>До 100</td>
+                        <td>Без обмежень</td>
+                    </tr>
+
+                    <tr>
+                        <th scope="row">Оцінювання альбомів</th>
+                        <td>Так</td>
+                        <td>Так</td>
+                        <td>Так</td>
+                    </tr>
+
+                    <tr>
+                        <th scope="row">Особисті рекомендації</th>
+                        <td>Ні</td>
+                        <td>Так</td>
+                        <td>Так</td>
+                    </tr>
+
+                    <tr>
+                        <td colspan="4">
+                            Усі тарифи допомагають зберігати твою музичну колекцію.
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="subscribe">
+            <h2>Приєднуйся до VinylMood</h2>
+            <p>Заповни форму та створи власну музичну колекцію!</p>
+
+            <form action="#" method="get">
+
+                <p>
+                    <label for="name">Твоє ім'я:</label>
+                    <input type="text" id="name" name="name" required>
+                </p>
+
+                <p>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </p>
+
+                <p>
+                    <label for="phone">Телефон:</label>
+                    <input type="tel" id="phone" name="phone">
+                </p>
+
+                <p>
+                    <label for="plan">Обери тариф:</label>
+                    <select id="plan" name="plan" required>
+                        <option value="">Обери тариф</option>
+                        <option value="basic">Basic</option>
+                        <option value="collector">Collector</option>
+                        <option value="premium">Premium</option>
+                    </select>
+                </p>
+
+                <fieldset>
+                    <legend>Формат повідомлень:</legend>
+
+                    <input type="radio" id="email-format"
+                        name="format" value="email" required>
+                    <label for="email-format">Email</label>
+
+                    <input type="radio" id="telegram-format"
+                        name="format" value="telegram">
+                    <label for="telegram-format">Telegram</label>
+                </fieldset>
+
+                <p>
+                    <input type="checkbox" id="agreement"
+                        name="agreement" required>
+                    <label for="agreement">
+                        Я погоджуюся з умовами використання.
+                    </label>
+                </p>
+
+                <p>
+                    <label for="wishes">Твої побажання:</label>
+                    <textarea id="wishes" name="wishes" rows="4"></textarea>
+                </p>
+
+                <button type="submit">Підписатися</button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 VinylMood. Усі права захищені.</p>
+
+        <p>
+            Контактна пошта:
+            <a href="mailto:vinylmood@example.com">
+                vinylmood@example.com
+            </a>
+        </p>
+
+        <p>Ми в соціальних мережах:</p>
+
+        <a href="#">Instagram</a>
+        <a href="#">Facebook</a>
+        <a href="#">Telegram</a>
+    </footer>
+
+</body>
+</html>
+
