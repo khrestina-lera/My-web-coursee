@@ -33,6 +33,7 @@ console.log(splitBill(-200, 3, 10));
 
 // PART 2: PASSWORD STRENGTH
 
+
 function passwordStrength(password) {
     const tips = [];
 
@@ -40,29 +41,26 @@ function passwordStrength(password) {
     const hasDigit = /[0-9]/.test(password);
     const hasUppercase = /[A-Z]/.test(password);
     const hasLowercase = /[a-z]/.test(password);
+    const hasBothCases = hasUppercase && hasLowercase;
     const hasSymbol = /[!@#$%^&*]/.test(password);
 
     if (!hasLength) {
-        tips.push("Зроби пароль довшим — мінімум 8 символів.");
+        tips.push("Додай щонайменше 8 символів.");
     }
 
     if (!hasDigit) {
         tips.push("Додай хоча б одну цифру.");
     }
 
-    if (!hasUppercase) {
-        tips.push("Додай хоча б одну велику літеру.");
-    }
-
-    if (!hasLowercase) {
-        tips.push("Додай хоча б одну малу літеру.");
+    if (!hasBothCases) {
+        tips.push("Використовуй великі та малі літери.");
     }
 
     if (!hasSymbol) {
         tips.push("Додай спеціальний символ: !@#$%^&*");
     }
 
-    const score = 5 - tips.length;
+    const score = 4 - tips.length;
 
     let level;
 
@@ -79,6 +77,7 @@ function passwordStrength(password) {
         tips: tips
     };
 }
+
 
 // TESTS
 console.log("PART 2: PASSWORD STRENGTH");
