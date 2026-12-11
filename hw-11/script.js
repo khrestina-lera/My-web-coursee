@@ -1,9 +1,9 @@
 
 // ==========================================
-// ДОМАШНЕЕ ЗАДАНИЕ №11 — КИНОАНАЛИТИКА
+// ДОМАШНЕЕ ЗАВДАНИЕ №11 — КІНОАНАЛІТИКА
 // ==========================================
 
-// 1. ДАТАСЕТ
+// DATASET
 
 const movies = [
   { title: "Темний лицар", year: 2008, genre: "бойовик", rating: 9.0, boxOffice: 1006, director: "Крістофер Нолан" },
@@ -27,11 +27,8 @@ const movies = [
 
 
 // ==========================================
-// 2. СІМ ОСНОВНИХ ФУНКЦІЙ
+// FUNCTION 1 — TOP RATED
 // ==========================================
-
-
-// Функція 1 — ТОП фільмів за рейтингом
 
 function topRated(movies, n) {
   return [...movies]
@@ -40,33 +37,44 @@ function topRated(movies, n) {
     .map(movie => movie.title);
 }
 
-console.log("1. Топ-5 фільмів:", topRated(movies, 5));
-console.log("Топ-3 фільмів:", topRated(movies, 3));
+console.log("1. TOP RATED:");
+console.log(topRated(movies, 5));
+console.log(topRated(movies, 3));
 
 
-// Функція 2 — Фільми після зазначеного року
+// ==========================================
+// FUNCTION 2 — RELEASED AFTER
+// ==========================================
 
 function releasedAfter(movies, year) {
   return movies.filter(movie => movie.year > year);
 }
 
-console.log("2. Фільми після 2018 року:", releasedAfter(movies, 2018));
-console.log("Фільми після 2023 року:", releasedAfter(movies, 2023));
+console.log("2. RELEASED AFTER:");
+console.log(releasedAfter(movies, 2018));
+console.log(releasedAfter(movies, 2023));
 
 
-// Функція 3 — Каса за жанрами
+// ==========================================
+// FUNCTION 3 — BOX OFFICE BY GENRE
+// ==========================================
 
 function boxOfficeByGenre(movies) {
   return movies.reduce((result, movie) => {
-    result[movie.genre] = (result[movie.genre] || 0) + movie.boxOffice;
+    result[movie.genre] =
+      (result[movie.genre] || 0) + movie.boxOffice;
+
     return result;
   }, {});
 }
 
-console.log("3. Каса за жанрами:", boxOfficeByGenre(movies));
+console.log("3. BOX OFFICE BY GENRE:");
+console.log(boxOfficeByGenre(movies));
 
 
-// Функція 4 — Середній рейтинг режисера
+// ==========================================
+// FUNCTION 4 — DIRECTOR RATING
+// ==========================================
 
 function directorRating(movies, director) {
   const directorMovies = movies.filter(
@@ -77,40 +85,32 @@ function directorRating(movies, director) {
     return "Режисера не знайдено";
   }
 
-  const total = directorMovies.reduce(
+  const average = directorMovies.reduce(
     (sum, movie) => sum + movie.rating, 0
-  );
+  ) / directorMovies.length;
 
-  return Number((total / directorMovies.length).toFixed(2));
+  return Number(average.toFixed(2));
 }
 
-console.log(
-  "4. Рейтинг Нолана:",
-  directorRating(movies, "Крістофер Нолан")
-);
-
-console.log(
-  "Рейтинг Кемерона:",
-  directorRating(movies, "Джеймс Кемерон")
-);
-
-console.log(
-  "Рейтинг Спілберга:",
-  directorRating(movies, "Стівен Спілберг")
-);
+console.log("4. DIRECTOR RATING:");
+console.log(directorRating(movies, "Крістофер Нолан"));
+console.log(directorRating(movies, "Джеймс Кемерон"));
+console.log(directorRating(movies, "Стівен Спілберг"));
 
 
-// Функція 5 — Найприбутковіший рік
+// ==========================================
+// FUNCTION 5 — BEST YEAR
+// ==========================================
 
 function bestYear(movies) {
-  return movies.reduce((result, movie) => {
-    result[movie.year] = (result[movie.year] || 0) + movie.boxOffice;
+  const totals = movies.reduce((result, movie) => {
+    result[movie.year] =
+      (result[movie.year] || 0) + movie.boxOffice;
+
     return result;
   }, {});
-}
 
-function getBestYear(movies) {
-  return Object.entries(bestYear(movies)).reduce(
+  return Object.entries(totals).reduce(
     (best, [year, total]) => {
       return total > best.total
         ? { year: Number(year), total }
@@ -120,10 +120,13 @@ function getBestYear(movies) {
   );
 }
 
-console.log("5. Найприбутковіший рік:", getBestYear(movies));
+console.log("5. BEST YEAR:");
+console.log(bestYear(movies));
 
 
-// Функція 6 — Пошук фільму за назвою
+// ==========================================
+// FUNCTION 6 — SEARCH BY TITLE
+// ==========================================
 
 function searchByTitle(movies, query) {
   return movies.filter(movie =>
@@ -131,12 +134,15 @@ function searchByTitle(movies, query) {
   );
 }
 
-console.log("6. Пошук за буквою а:", searchByTitle(movies, "а"));
-console.log("Пошук Мавки:", searchByTitle(movies, "МАВ"));
-console.log("Пошук хоббіта:", searchByTitle(movies, "хоббіт"));
+console.log("6. SEARCH BY TITLE:");
+console.log(searchByTitle(movies, "а"));
+console.log(searchByTitle(movies, "МАВ"));
+console.log(searchByTitle(movies, "хоббіт"));
 
 
-// Функція 7 — Рекомендація фільму
+// ==========================================
+// FUNCTION 7 — RECOMMEND
+// ==========================================
 
 function recommend(movies, genre, minRating) {
   const candidates = movies.filter(movie =>
@@ -147,15 +153,18 @@ function recommend(movies, genre, minRating) {
     return "Нічого не знайдено";
   }
 
-  return candidates[Math.floor(Math.random() * candidates.length)];
+  return candidates[
+    Math.floor(Math.random() * candidates.length)
+  ];
 }
 
-console.log("7. Рекомендація драми:", recommend(movies, "драма", 8.4));
-console.log("Рекомендація анімації:", recommend(movies, "анімація", 9));
+console.log("7. RECOMMEND:");
+console.log(recommend(movies, "драма", 8.4));
+console.log(recommend(movies, "анімація", 9));
 
 
 // ==========================================
-// 3. БОНУС — PIPELINE
+// BONUS — TOP 3 DRAMAS OF 2010s
 // ==========================================
 
 function top3DramasOf2010s(movies) {
@@ -170,5 +179,7 @@ function top3DramasOf2010s(movies) {
     .map(movie => movie.title);
 }
 
-console.log("Бонус. Топ-3 драми 2010-х:", top3DramasOf2010s(movies));
+console.log("BONUS — TOP 3 DRAMAS OF 2010s:");
+console.log(top3DramasOf2010s(movies));
+
 
