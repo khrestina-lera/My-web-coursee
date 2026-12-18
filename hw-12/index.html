@@ -1,1 +1,438 @@
 
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>VinylMood — Колекція вінілових платівок</title>
+
+    <meta name="description" content="VinylMood — твоя власна колекція вінілових платівок.">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #29231f;
+            background: #f8f5ef;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            padding: 20px 8%;
+            background: #29231f;
+            color: white;
+        }
+
+        header h2 {
+            margin: 0;
+            color: #d9b77e;
+        }
+
+        nav {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            color: #d9b77e;
+        }
+
+        main {
+            max-width: 1100px;
+            margin: auto;
+            padding: 25px;
+        }
+
+        section {
+            margin-bottom: 55px;
+        }
+
+        h1, h2, h3 {
+            color: #4a3528;
+        }
+
+        #about {
+            text-align: center;
+            padding: 50px 15px;
+        }
+
+        #about img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 12px;
+            margin-top: 20px;
+        }
+
+        ul, ol {
+            padding-left: 25px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+        }
+
+        th, td {
+            border: 1px solid #c9bba8;
+            padding: 12px;
+            text-align: left;
+        }
+
+        th {
+            background: #e9dfd0;
+        }
+
+        form {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            max-width: 600px;
+        }
+
+        input, select, textarea {
+            padding: 10px;
+            margin-top: 5px;
+            max-width: 100%;
+        }
+
+        form button {
+            padding: 12px 25px;
+            background: #4a3528;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        form button:hover {
+            background: #75563f;
+        }
+
+        footer {
+            background: #29231f;
+            color: white;
+            padding: 30px 8%;
+            text-align: center;
+        }
+
+        footer a {
+            color: #d9b77e;
+            margin: 0 8px;
+        }
+
+        @media (max-width: 650px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav {
+                justify-content: center;
+            }
+
+            table {
+                font-size: 13px;
+            }
+
+            th, td {
+                padding: 7px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+        <h2>VinylMood</h2>
+
+        <nav>
+            <a href="#about">Про колекцію</a>
+            <a href="#features">Можливості</a>
+            <a href="#genres">Жанри</a>
+            <a href="#vinyl-collection">Платівки</a>
+            <a href="#plans">Тарифи</a>
+            <a href="#subscribe">Підписка</a>
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- ABOUT -->
+
+        <section id="about">
+
+            <h1>VinylMood — твій світ вінілових платівок</h1>
+
+            <p>
+                Збирай улюблені вінілові платівки, відкривай нову музику
+                та створюй власну музичну колекцію.
+                VinylMood допоможе зберігати історію твоїх музичних відкриттів.
+            </p>
+
+            <img
+                src="https://images.unsplash.com/photo-1603048588665-791ca8aea617"
+                alt="Вінілова платівка на програвачі"
+                width="400"
+            >
+
+        </section>
+
+
+        <!-- FEATURES -->
+
+        <section id="features">
+
+            <h2>Що всередині VinylMood?</h2>
+
+            <ul>
+                <li>Створення власної колекції платівок.</li>
+                <li>Збереження улюблених альбомів.</li>
+                <li>Пошук музики за жанрами.</li>
+                <li>Оцінювання прослуханих альбомів.</li>
+                <li>Відстеження нових музичних надходжень.</li>
+            </ul>
+
+            <h3>Як почати користуватися за 3 кроки?</h3>
+
+            <ol>
+                <li>Зареєструйся на VinylMood.</li>
+                <li>Додай свої улюблені платівки.</li>
+                <li>Насолоджуйся власною музичною колекцією.</li>
+            </ol>
+
+        </section>
+
+
+        <!-- GENRES -->
+
+        <section id="genres">
+
+            <h2>Відкрий світ вінілової музики</h2>
+
+            <p>
+                Вінілові платівки дозволяють насолоджуватися
+                музикою та відкривати для себе нові звучання.
+            </p>
+
+            <ul>
+                <li>Rock — енергійна та легендарна музика.</li>
+                <li>Jazz — мелодійні та атмосферні композиції.</li>
+                <li>Pop — популярні музичні хіти.</li>
+                <li>Classical — вічна класична музика.</li>
+            </ul>
+
+        </section>
+
+
+        <!-- PLANS -->
+
+        <section id="plans">
+
+            <h2>Тарифи VinylMood</h2>
+
+            <table>
+
+                <caption>Обери свій план підписки</caption>
+
+                <thead>
+                    <tr>
+                        <th scope="col">Можливості</th>
+                        <th scope="col">Basic</th>
+                        <th scope="col">Collector</th>
+                        <th scope="col">Premium</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <th scope="row">Ціна на місяць</th>
+                        <td>Безкоштовно</td>
+                        <td>99 грн</td>
+                        <td>199 грн</td>
+                    </tr>
+
+                    <tr>
+                        <th scope="row">Кількість платівок</th>
+                        <td>До 20</td>
+                        <td>До 100</td>
+                        <td>Без обмежень</td>
+                    </tr>
+
+                    <tr>
+                        <th scope="row">Оцінювання альбомів</th>
+                        <td>Так</td>
+                        <td>Так</td>
+                        <td>Так</td>
+                    </tr>
+
+                    <tr>
+                        <th scope="row">Особисті рекомендації</th>
+                        <td>Ні</td>
+                        <td>Так</td>
+                        <td>Так</td>
+                    </tr>
+
+                    <tr>
+                        <td colspan="4">
+                            Усі тарифи допомагають зберігати твою музичну колекцію.
+                        </td>
+                    </tr>
+
+                </tbody>
+            </table>
+
+        </section>
+
+
+        <!-- SUBSCRIBE -->
+
+        <section id="subscribe">
+
+            <h2>Приєднуйся до VinylMood</h2>
+
+            <p>Заповни форму та створи власну музичну колекцію!</p>
+
+            <form action="#" method="get">
+
+                <p>
+                    <label for="name">Твоє ім'я:</label><br>
+                    <input type="text" id="name" name="name" required>
+                </p>
+
+                <p>
+                    <label for="email">Email:</label><br>
+                    <input type="email" id="email" name="email" required>
+                </p>
+
+                <p>
+                    <label for="phone">Телефон:</label><br>
+                    <input type="tel" id="phone" name="phone">
+                </p>
+
+                <p>
+                    <label for="plan">Обери тариф:</label><br>
+
+                    <select id="plan" name="plan" required>
+                        <option value="">Обери тариф</option>
+                        <option value="basic">Basic</option>
+                        <option value="collector">Collector</option>
+                        <option value="premium">Premium</option>
+                    </select>
+                </p>
+
+                <fieldset>
+
+                    <legend>Формат повідомлень:</legend>
+
+                    <input
+                        type="radio"
+                        id="email-format"
+                        name="format"
+                        value="email"
+                        required
+                    >
+
+                    <label for="email-format">Email</label>
+
+                    <input
+                        type="radio"
+                        id="telegram-format"
+                        name="format"
+                        value="telegram"
+                    >
+
+                    <label for="telegram-format">Telegram</label>
+
+                </fieldset>
+
+                <p>
+                    <input
+                        type="checkbox"
+                        id="agreement"
+                        name="agreement"
+                        required
+                    >
+
+                    <label for="agreement">
+                        Я погоджуюся з умовами використання.
+                    </label>
+                </p>
+
+                <p>
+                    <label for="wishes">Твої побажання:</label><br>
+
+                    <textarea
+                        id="wishes"
+                        name="wishes"
+                        rows="4"
+                    ></textarea>
+                </p>
+
+                <button type="submit">Підписатися</button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>&copy; 2026 VinylMood. Усі права захищені.</p>
+
+        <p>
+            Контактна пошта:
+            <a href="mailto:vinylmood@example.com">
+                vinylmood@example.com
+            </a>
+        </p>
+
+        <p>Ми в соціальних мережах:</p>
+
+        <a href="#">Instagram</a>
+        <a href="#">Facebook</a>
+        <a href="#">Telegram</a>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
